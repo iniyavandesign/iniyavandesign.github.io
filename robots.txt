@@ -1,21 +1,94 @@
-# Standard Web Crawlers
+# Standard Web Crawlers (Block PDF resume indexing)
 User-agent: *
 Allow: /
+Disallow: /*.pdf$
+Disallow: /iniyavan_m_ui_ux_designer.pdf
+Disallow: /image/iniyavan_m_ui_ux_designer.pdf
+Disallow: /image/iniyavan.pdf
 
-# AI Search & Answer Engine Crawlers (AEO / GEO)
-User-agent: GPTBot
+# Google Search & Google Gemini / AI Overviews (GEO)
+User-agent: Googlebot
 Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
+Disallow: /*.pdf$
+Disallow: /iniyavan_m_ui_ux_designer.pdf
+Disallow: /image/iniyavan_m_ui_ux_designer.pdf
+Disallow: /image/iniyavan.pdf
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /*.pdf$
+Disallow: /iniyavan_m_ui_ux_designer.pdf
+Disallow: /image/iniyavan_m_ui_ux_designer.pdf
+Disallow: /image/iniyavan.pdf
 
+User-agent: GoogleOther
+Allow: /
+Disallow: /*.pdf$
+
+# OpenAI / ChatGPT / SearchGPT Crawlers (GEO)
+User-agent: GPTBot
+Allow: /
+Disallow: /*.pdf$
+Disallow: /iniyavan_m_ui_ux_designer.pdf
+Disallow: /image/iniyavan_m_ui_ux_designer.pdf
+Disallow: /image/iniyavan.pdf
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /*.pdf$
+Disallow: /iniyavan_m_ui_ux_designer.pdf
+Disallow: /image/iniyavan_m_ui_ux_designer.pdf
+Disallow: /image/iniyavan.pdf
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /*.pdf$
+
+# Perplexity AI Crawlers
 User-agent: PerplexityBot
 Allow: /
+Disallow: /*.pdf$
 
+User-agent: Perplexity-User
+Allow: /
+Disallow: /*.pdf$
+
+# Anthropic / Claude Crawlers
 User-agent: ClaudeBot
 Allow: /
+Disallow: /*.pdf$
 
+User-agent: Claude-Web
+Allow: /
+Disallow: /*.pdf$
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /*.pdf$
+
+# Microsoft Copilot / Bing & Apple Intelligence Crawlers
+User-agent: Bingbot
+Allow: /
+Disallow: /*.pdf$
+
+User-agent: Applebot
+Allow: /
+Disallow: /*.pdf$
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /*.pdf$
+
+# Meta AI & Cohere Crawlers
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /*.pdf$
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /*.pdf$
+
+# Sitemaps & AI Context Files
 Sitemap: https://iniyavandesign.github.io/sitemap.xml
+# LLMs Context: https://iniyavandesign.github.io/llms.txt
+# LLMs Full Context: https://iniyavandesign.github.io/llms-full.txt

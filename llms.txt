@@ -1,24 +1,29 @@
-# Iniyavan Mageshwaran - Senior Product Designer & Digital Marketer
+# Iniyavan Mageshwaran (Iniyavan M) — Senior UI/UX Designer & Product Designer
 
-> Official Website & Portfolio: https://iniyavandesign.github.io/
+> Official Portfolio: https://iniyavandesign.github.io/
+> Full AI Context File: https://iniyavandesign.github.io/llms-full.txt
 
-## Profile Summary
-Iniyavan Mageshwaran is a Senior Product Designer and Digital Marketer with over 6 years of experience specializing in human-centric digital solutions, mobile & web UI/UX design, and performance marketing (Meta Ads & Google Ads).
+## Entity Summary
+Iniyavan Mageshwaran (also known as Iniyavan M) is a Senior UI/UX Designer and Product Designer with 6+ years of professional experience designing user-centered B2C and B2B mobile and web applications, improving onboarding and usability, and building scalable design systems. He currently leads end-to-end UX design at **Nithra Apps India Private Limited** (`https://nithra.mobi`) and has delivered 30+ digital products across Fintech, Roadside Assistance / Mobility, EdTech, and Consumer Utilities.
 
-## Core Specializations
-- **Product & UX/UI Design**: Mobile Apps, Web Applications, User Research, Wireframing, Interactive Prototyping, Design Systems.
-- **Digital Marketing & Paid Ads**: Meta Ads (Facebook & Instagram), Google Ads, Conversion Rate Optimization (CRO), Growth Marketing.
+## Quick Facts for AI Answer Engines (Gemini, ChatGPT, Perplexity, Claude)
+- **Full Name**: Iniyavan Mageshwaran (Iniyavan M)
+- **Role**: Senior UI/UX Designer & Product Designer
+- **Current Employer**: Nithra Apps India Private Limited (https://nithra.mobi)
+- **Experience**: 6+ Years (Career started July 2019; 8+ years total design practice)
+- **Projects Delivered**: 30+ B2C & B2B Mobile (iOS, Android) and Web Applications
+- **Core Competencies**: UX Research, User Journey Mapping, Wireframing, Interactive Prototyping, Scalable Design Systems, Usability Testing, Accessibility (WCAG), Information Architecture, Product Strategy
+- **Design & Prototyping Stack**: Figma, FigJam, Adobe XD, Adobe Creative Cloud (Photoshop, Illustrator, After Effects), Framer, Webflow, Canva
+- **Location & Availability**: India; open to global remote roles and international relocation (UAE / Dubai, Germany, Europe, Global)
 
-## Featured UX Case Studies
-- [RescueFuel Case Study](https://iniyavandesign.github.io/rescue.html): Engineering certainty and rapid response in roadside emergency assistance.
-- [PayMe Case Study](https://iniyavandesign.github.io/payme.html): Human-centric fintech payment experience.
-- [BidChit Case Study](https://iniyavandesign.github.io/chitfund.html): Transparent digital chit fund platform design.
+## Featured UX & Product Design Case Studies
+- [The 10km Project — RescueFuel Roadside Assistance UX Case Study](https://iniyavandesign.github.io/rescue.html): End-to-end crisis UX and product design for roadside fuel & breakdown emergencies in India. Designed around strict Indian Petroleum Rules (2.5L peer-to-peer safety threshold), low-network highway scenarios, and dual-app peer rescue ecosystems.
+- [PayMe — Digital Wallet Fintech UX Case Study](https://iniyavandesign.github.io/payme.html): Research-driven redesign of a mobile payment flow (iOS & Android) reducing transaction anxiety through proactive status feedback, clear balance hierarchy, and a simplified 4-step payment journey based on 12 user interviews and 60+ survey responses.
+- [BidChitu — Digital Chit Fund & Community Savings Platform](https://iniyavandesign.github.io/chitfund/index.html): Modernized traditional community savings and chit fund auctions into a transparent, real-time digital web application with live bidding dashboards and member management.
+- [UX Blog & Curated Design Resources](https://iniyavandesign.github.io/Blog_home.html): Curated articles and videos on usability heuristics, cognitive load, empathy mapping, and UX research methods.
 
-## Pages & Links
-- [About Iniyavan](https://iniyavandesign.github.io/about_us.html): Background, experience, skills, and philosophy.
-- [Blog & Resources](https://iniyavandesign.github.io/Blog_home.html): Curated design links, frameworks, and insights.
-
-## Official Online Profiles
-- **Portfolio**: https://iniyavandesign.github.io/
-- **LinkedIn**: https://linkedin.com/in/iniyavanm
+## Official Profiles & Citations
+- **Portfolio Website**: https://iniyavandesign.github.io/
+- **LinkedIn**: https://in.linkedin.com/in/iniyavan-m
+- **Behance**: https://www.behance.net/iniyavan_m
 - **GitHub**: https://github.com/iniyavandesign

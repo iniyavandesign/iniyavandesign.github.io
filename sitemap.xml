@@ -5,38 +5,50 @@
                             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
     <loc>https://iniyavandesign.github.io/</loc>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
   </url>
   <url>
-    <loc>https://iniyavandesign.github.io/about_us.html</loc>
-    <lastmod>2026-07-27</lastmod>
+    <loc>https://iniyavandesign.github.io/rescue.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://iniyavandesign.github.io/payme.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://iniyavandesign.github.io/chitfund/index.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://iniyavandesign.github.io/Blog_home.html</loc>
-    <lastmod>2026-07-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://iniyavandesign.github.io/rescue.html</loc>
-    <lastmod>2026-07-27</lastmod>
+    <loc>https://iniyavandesign.github.io/about_us.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://iniyavandesign.github.io/payme.html</loc>
-    <lastmod>2026-07-27</lastmod>
+    <loc>https://iniyavandesign.github.io/llms.txt</loc>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
+    <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://iniyavandesign.github.io/chitfund.html</loc>
-    <lastmod>2026-07-27</lastmod>
+    <loc>https://iniyavandesign.github.io/llms-full.txt</loc>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
+    <priority>0.90</priority>
   </url>
 </urlset>

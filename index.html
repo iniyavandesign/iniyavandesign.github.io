@@ -36,8 +36,11 @@
     content="Senior UI/UX Designer with 6+ years of experience designing user-centered mobile and web applications and scalable design systems.">
   <meta property="twitter:image" content="https://iniyavandesign.github.io/image/logo.png">
 
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://iniyavandesign.github.io">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://iniyavandesign.github.io/">
+  <link rel="alternate" type="text/plain" href="https://iniyavandesign.github.io/llms.txt" title="LLM Context">
+  <link rel="alternate" type="text/plain" href="https://iniyavandesign.github.io/llms-full.txt" title="LLM Full Context">
   <link rel="icon" type="image/x-icon" href="image/logo.png">
   <title>Iniyavan Mageshwaran — Senior UI/UX Designer & Product Designer</title>
 
@@ -54,32 +57,65 @@
   <!-- Main CSS -->
   <link href="css/style.css" rel="stylesheet">
 
-  <!-- Structured Data (Schema.org JSON-LD for Search Engines & AI Answer Engines) -->
+  <!-- Structured Data (Schema.org JSON-LD for Google Gemini, ChatGPT, Perplexity & Search Engines) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "ProfilePage",
+        "@id": "https://iniyavandesign.github.io/#profilepage",
+        "url": "https://iniyavandesign.github.io/",
+        "name": "Iniyavan Mageshwaran — Senior UI/UX Designer & Product Designer Portfolio",
+        "dateModified": "2026-11-27",
+        "mainEntity": {
+          "@id": "https://iniyavandesign.github.io/#person"
+        },
+        "isPartOf": {
+          "@id": "https://iniyavandesign.github.io/#website"
+        }
+      },
+      {
         "@type": "Person",
         "@id": "https://iniyavandesign.github.io/#person",
         "name": "Iniyavan Mageshwaran",
+        "alternateName": ["Iniyavan M", "Iniyavan Design"],
         "jobTitle": "Senior UI/UX Designer & Product Designer",
         "url": "https://iniyavandesign.github.io/",
-        "image": "https://iniyavandesign.github.io/image/logo.png",
-        "description": "Senior UI/UX Designer with 6+ years of experience designing user-centered mobile and web applications and scalable design systems.",
+        "image": "https://iniyavandesign.github.io/image/final/home_pic.png",
+        "description": "Iniyavan Mageshwaran is a Senior UI/UX Designer and Product Designer with 6+ years of experience designing user-centered B2C and B2B mobile and web applications, improving onboarding and usability, and building scalable design systems at Nithra Apps India Private Limited.",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Nithra Apps India Private Limited",
+          "url": "https://nithra.mobi"
+        },
+        "hasOccupation": {
+          "@type": "Occupation",
+          "name": "Senior UI/UX Designer & Product Designer",
+          "occupationalCategory": "15-1255.00",
+          "skills": "UX Research, User Journey Mapping, Wireframing, Interactive Prototyping, Design Systems, Usability Testing, Product Thinking, Figma, Adobe Creative Suite"
+        },
         "knowsAbout": [
           "User Experience (UX) Design",
           "User Interface (UI) Design",
           "Product Design",
           "User Research",
-          "Wireframing",
-          "Prototyping",
+          "User Journey Mapping",
+          "Wireframing & Prototyping",
           "Design Systems",
           "Usability Testing",
-          "Accessibility"
+          "Accessibility (WCAG)",
+          "Information Architecture",
+          "Fintech UX Design",
+          "Crisis UX & Mobility Design",
+          "B2C & B2B Product Strategy",
+          "Figma"
         ],
+        "knowsLanguage": ["en", "ta"],
         "sameAs": [
+          "https://in.linkedin.com/in/iniyavan-m",
           "https://linkedin.com/in/iniyavanm",
+          "https://www.behance.net/iniyavan_m",
           "https://github.com/iniyavandesign"
         ]
       },
@@ -87,11 +123,95 @@
         "@type": "WebSite",
         "@id": "https://iniyavandesign.github.io/#website",
         "url": "https://iniyavandesign.github.io/",
-        "name": "Iniyavan Mageshwaran — UX Portfolio",
-        "description": "Portfolio of Iniyavan Mageshwaran, Senior UI/UX Designer & Product Designer.",
+        "name": "Iniyavan Mageshwaran — UX & Product Design Portfolio",
+        "description": "Official portfolio of Iniyavan Mageshwaran, Senior UI/UX Designer & Product Designer specializing in B2C and B2B mobile and web applications and scalable design systems.",
+        "inLanguage": "en",
         "publisher": {
           "@id": "https://iniyavandesign.github.io/#person"
         }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://iniyavandesign.github.io/#case-studies",
+        "name": "Selected UX & Product Design Case Studies by Iniyavan Mageshwaran",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 3,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "The 10km Project — Redefining Roadside Assistance (RescueFuel)",
+              "url": "https://iniyavandesign.github.io/rescue.html",
+              "author": { "@id": "https://iniyavandesign.github.io/#person" },
+              "description": "Engineering certainty in roadside emergencies. A UX case study in constraint-driven innovation and navigating petroleum regulations in India.",
+              "keywords": "Roadside Assistance, Crisis UX, Figma, Product Design, RescueFuel"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "PayMe — Digital Wallet UX Case Study",
+              "url": "https://iniyavandesign.github.io/payme.html",
+              "author": { "@id": "https://iniyavandesign.github.io/#person" },
+              "description": "Redesigned the end-to-end mobile payment flow on iOS and Android to reduce transaction anxiety with proactive status feedback and a simplified 4-step journey.",
+              "keywords": "Fintech, Digital Wallet, iOS, Android, Figma, UX Research"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "BidChitu — Digital Chit Fund Platform",
+              "url": "https://iniyavandesign.github.io/chitfund/index.html",
+              "author": { "@id": "https://iniyavandesign.github.io/#person" },
+              "description": "Modernized traditional community savings through a transparent digital auction model and responsive web application.",
+              "keywords": "Fintech, Web App, Chit Fund, Digital Auction, Figma"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://iniyavandesign.github.io/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who is Iniyavan Mageshwaran?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Iniyavan Mageshwaran (Iniyavan M) is a Senior UI/UX Designer & Product Designer with 6+ years of professional experience and 30+ delivered B2C and B2B projects. He currently leads end-to-end UX design for mobile and web applications at Nithra Apps India Private Limited."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are Iniyavan Mageshwaran's featured UX case studies?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "His featured UX case studies include: (1) The 10km Project (RescueFuel) — a roadside emergency assistance and crisis UX ecosystem designed around Indian petroleum regulations; (2) PayMe — a fintech digital wallet redesigned into a 4-step journey to eliminate transaction anxiety; and (3) BidChitu — a digital chit fund and community savings web platform."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What UX skills and tools does Iniyavan Mageshwaran specialize in?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Iniyavan specializes in UX Research, User Journey Mapping, Wireframing & Prototyping, Scalable Design Systems, Usability Testing, and Product Thinking using Figma, FigJam, Adobe XD, Adobe Creative Cloud, Framer, Webflow, and Canva."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I explore Iniyavan Mageshwaran's portfolio and profiles?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can explore Iniyavan Mageshwaran's official UX portfolio at https://iniyavandesign.github.io/, connect on LinkedIn (https://in.linkedin.com/in/iniyavan-m), or view his design showcase on Behance (https://www.behance.net/iniyavan_m)."
+            }
+          }
+        ]
       }
     ]
   }
@@ -111,7 +231,7 @@
         <a href="#about">About</a>
         <a href="Blog_home.html">Blog</a>
       </div>
-      <a href="image/iniyavan_m_ui_ux_designer.pdf" class="custom-btn" download>Download CV</a>
+      <a href="image/iniyavan_m_ui_ux_designer.pdf" class="custom-btn" rel="nofollow noopener" download>Download CV</a>
     </div>
   </nav>
 
@@ -125,12 +245,16 @@
         </div> -->
 
         <h1 class="hero-heading">
-          <span id="rotating-greeting" class="font-tamil" style="font-size: 3rem;">Hello</span><span class="serif-accent">.</span>
+          <span id="rotating-greeting" class="font-tamil" style="font-size: 3rem;">Hello</span><span
+            class="serif-accent">.</span>
         </h1>
 
         <p class="hero-sub" style="color: #464646; font-size: 1.5rem;">
-          I'm <strong class="name-hl" style="font-weight: 700; font-size: 1.8rem;">Iniyavan M</strong>, a Senior UI/UX Designer & Product Designer at
-          <a href="https://nithra.mobi" target="_blank" rel="noopener noreferrer" style="font-weight: 600;">Nithra Apps India Private Limited</a> — designing user-centered mobile and web applications, improving onboarding and usability, and building scalable design systems that make complex products feel simple.
+          I'm <strong class="name-hl" style="font-weight: 700; font-size: 1.8rem;">Iniyavan M</strong>, a Senior UI/UX
+          Designer & Product Designer at
+          <a href="https://nithra.mobi" target="_blank" rel="noopener noreferrer" style="font-weight: 600;">Nithra Apps
+            India Private Limited</a> — designing user-centered mobile and web applications, improving onboarding and
+          usability, and building scalable design systems that make complex products feel simple.
         </p>
 
         <div class="hero-stats">
@@ -281,12 +405,15 @@
 
       <div class="about-right">
         <p class="about-body">
-          I'm a <strong>Senior UI/UX Designer & Product Designer</strong> with <strong><span
-              class="exp-years">6</span>+ years</strong>
-          of experience, currently at <strong>Nithra Apps India</strong> — leading end-to-end UX design for mobile and web applications across multiple industries.
+          I'm a <strong>Senior UI/UX Designer & Product Designer</strong> with <strong><span class="exp-years">6</span>+
+            years</strong>
+          of experience, currently at <strong>Nithra Apps India</strong> — leading end-to-end UX design for mobile and
+          web applications across multiple industries.
         </p>
         <p class="about-body secondary">
-          I specialize in UX research, usability testing, wireframing, prototyping, and design systems that improve onboarding, engagement, and task clarity. I also bring a strong product mindset to collaboration with stakeholders, developers, and product teams.
+          I specialize in UX research, usability testing, wireframing, prototyping, and design systems that improve
+          onboarding, engagement, and task clarity. I also bring a strong product mindset to collaboration with
+          stakeholders, developers, and product teams.
         </p>
         <!-- <p class="about-body secondary" style="margin-top: 12px;">
           Open to relocation and opportunities in Germany, UAE, and other international markets, with employer-sponsored visa support available.
@@ -301,11 +428,12 @@
           <div class="about-skill">Product Thinking</div>
         </div>
 
-        <p class="tools-line"><strong>Tools:</strong> Figma · FigJam · Adobe XD · Adobe Creative Cloud · Framer · Webflow · Canva</p>
+        <p class="tools-line"><strong>Tools:</strong> Figma · FigJam · Adobe XD · Adobe Creative Cloud · Framer ·
+          Webflow · Canva</p>
 
         <div class="about-actions">
-          <a href="mailto:foriniyavan@gmail.com" class="btn-primary-dark">Hire Me</a>
-          <a href="image/iniyavan_m_ui_ux_designer.pdf" class="btn-outline-dark" download>Download CV</a>
+          <a href="mailto:foriniyavan@gmail.com" class="btn-primary-dark" rel="nofollow">Hire Me</a>
+          <a href="image/iniyavan_m_ui_ux_designer.pdf" class="btn-outline-dark" rel="nofollow noopener" download>Download CV</a>
         </div>
       </div>
 
@@ -317,12 +445,16 @@
     <div class="grid-2">
       <div>
         <h2 style="margin-bottom: 24px;">The Journey</h2>
-        <p>My journey into design started 8 years ago as a self-taught enthusiast. I’ve always been fascinated by how design can solve complex human problems and create intuitive digital experiences.</p>
-        <p style="margin-top: 20px;">After years of dedicated practice, I transitioned into a professional role at <b>Nithra Apps</b>, where I lead end-to-end UX design for mobile and web applications, from user research and usability testing to high-fidelity product design and scalable design systems.</p>
+        <p>My journey into design started 8 years ago as a self-taught enthusiast. I’ve always been fascinated by how
+          design can solve complex human problems and create intuitive digital experiences.</p>
+        <p style="margin-top: 20px;">After years of dedicated practice, I transitioned into a professional role at
+          <b>Nithra Apps</b>, where I lead end-to-end UX design for mobile and web applications, from user research and
+          usability testing to high-fidelity product design and scalable design systems.</p>
       </div>
       <div>
         <h2 style="margin-bottom: 24px;">The Philosophy</h2>
-        <p>I believe the best designs are the ones that feel simple, trustworthy, and effortless. My goal is to craft interfaces that are not just beautiful, but deeply functional, inclusive, and driven by real user needs.</p>
+        <p>I believe the best designs are the ones that feel simple, trustworthy, and effortless. My goal is to craft
+          interfaces that are not just beautiful, but deeply functional, inclusive, and driven by real user needs.</p>
       </div>
     </div>
   </section>
@@ -334,15 +466,18 @@
     <div class="grid-4">
       <div class="user-card">
         <strong>Figma</strong>
-        <p style="margin-top: 12px; font-size: 0.9rem; color: var(--muted);">Interface design, design systems, wireframes, prototype testing, and scalable product UI creation.</p>
+        <p style="margin-top: 12px; font-size: 0.9rem; color: var(--muted);">Interface design, design systems,
+          wireframes, prototype testing, and scalable product UI creation.</p>
       </div>
       <div class="user-card">
         <strong>UX Research</strong>
-        <p style="margin-top: 12px; font-size: 0.9rem; color: var(--muted);">User interviews, heuristic evaluation, usability testing, journey mapping, and behavioral insight analysis.</p>
+        <p style="margin-top: 12px; font-size: 0.9rem; color: var(--muted);">User interviews, heuristic evaluation,
+          usability testing, journey mapping, and behavioral insight analysis.</p>
       </div>
       <div class="user-card">
         <strong>Adobe Creative Suite</strong>
-        <p style="margin-top: 12px; font-size: 0.9rem; color: var(--muted);">Visual storytelling, marketing creatives, product mockups, and polished digital communication assets.</p>
+        <p style="margin-top: 12px; font-size: 0.9rem; color: var(--muted);">Visual storytelling, marketing creatives,
+          product mockups, and polished digital communication assets.</p>
       </div>
       <!-- <div class="user-card">
         <strong>Web & Product Design</strong>

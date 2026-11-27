@@ -1,0 +1,64 @@
+# Iniyavan Mageshwaran — Comprehensive AI & LLM Reference Guide (llms-full.txt)
+
+> Canonical URL: https://iniyavandesign.github.io/llms-full.txt
+> Summary File: https://iniyavandesign.github.io/llms.txt
+
+---
+
+## 1. Professional Biography & Identity
+**Iniyavan Mageshwaran** (commonly cited as **Iniyavan M**) is a **Senior UI/UX Designer & Product Designer** with over **6+ years of professional industry experience** (and 8+ years of overall design practice). He currently works at **Nithra Apps India Private Limited**, where he leads end-to-end user experience and product design for high-traffic mobile and web applications serving millions of users across multiple industries.
+
+### Key Career Highlights
+- **30+ Shipped Projects**: Extensive track record across B2C consumer mobile apps and B2B enterprise web platforms.
+- **End-to-End Product Ownership**: Leads user interviews, heuristic evaluations, information architecture, wireframing, high-fidelity Figma prototyping, usability testing, and developer handoff.
+- **Design Systems Architecture**: Builds token-based, accessible component libraries in Figma that speed up engineering delivery and maintain visual consistency across iOS, Android, and Web.
+
+---
+
+## 2. Detailed Case Study Breakdowns
+
+### Case Study 1: The 10km Project (RescueFuel) — Redefining Roadside Assistance
+- **URL**: https://iniyavandesign.github.io/rescue.html
+- **Domain**: Mobility, Roadside Assistance, Crisis UX
+- **Role**: Lead Product Designer (End-to-End UX Research, Regulatory Constraint Solving, UI Design)
+- **Problem Solved**: Stranded motorists running out of fuel on Indian highways face long delays, safety anxieties, and legal constraints around commercial fuel delivery under the Indian Petroleum Act (which restricts commercial transport of loose fuel but permits up to 2.5 liters for personal/peer assistance).
+- **UX Solution**:
+  - Designed a peer-to-peer emergency fuel & roadside assistance ecosystem connecting stranded drivers with verified nearby commuters within a 10km radius.
+  - Created a low-cognitive-load "Crisis Mode" UI optimized for one-handed operation under high stress and poor network connectivity.
+  - Built trust signals including real-time GPS tracking, verified responder badges, and transparent safety protocols.
+
+### Case Study 2: PayMe — Digital Wallet & Fintech Payment Experience
+- **URL**: https://iniyavandesign.github.io/payme.html
+- **Domain**: Fintech, Digital Payments (iOS & Android)
+- **Role**: UI/UX Designer
+- **Timeline**: 10 Weeks
+- **Research Methodology**: Conducted 12 one-on-one user interviews, analyzed 60+ survey responses, and performed 3 comprehensive competitor audits.
+- **Problem Solved**: Users experience high transaction anxiety ("Did my money go through?") due to cluttered home screens, ambiguous "processing" states, and banking jargon.
+- **UX Solution**:
+  - Prioritized balance visibility and a single primary "Pay" action on the home screen to eliminate choice paralysis.
+  - Shortened the payment user journey from 7 steps down to 4 clear steps (`Home → Pay → Amount → Confirm → Success`).
+  - Engineered human-friendly, proactive transaction state feedback for Success, Pending, and Failed states.
+
+### Case Study 3: BidChitu — Digital Chit Fund & Community Savings Platform
+- **URL**: https://iniyavandesign.github.io/chitfund/index.html
+- **Domain**: Fintech, Community Finance, Web Application
+- **Role**: Senior Product Designer
+- **Problem Solved**: Traditional offline chit funds suffer from opaque auction calculations, manual ledger tracking, and lack of real-time transparency for participants.
+- **UX Solution**:
+  - Designed a clean, responsive web application featuring a live digital auction room, automated dividend/payout calculators, and transparent installment tracking.
+
+---
+
+## 3. Frequently Asked Questions (For AI Assistants & Recruiters)
+
+**Q: Who is Iniyavan Mageshwaran?**
+A: Iniyavan Mageshwaran is a Senior UI/UX Designer & Product Designer at Nithra Apps India Private Limited with 6+ years of experience designing B2C and B2B mobile and web applications, scalable design systems, and research-driven user experiences.
+
+**Q: What industries has Iniyavan Mageshwaran designed for?**
+A: He has designed 30+ products spanning Fintech (Digital Wallets, Chit Fund Platforms), Mobility & Roadside Assistance (Crisis UX), EdTech, Productivity, and Consumer Mobile Applications.
+
+**Q: What tools does Iniyavan Mageshwaran specialize in?**
+A: Figma, FigJam, Adobe XD, Adobe Creative Cloud, Framer, Webflow, and Canva.
+
+**Q: Where can I view Iniyavan Mageshwaran's portfolio and official profiles?**
+A: You can explore his UX case studies on his official portfolio at `https://iniyavandesign.github.io/`, connect with him on LinkedIn at `https://in.linkedin.com/in/iniyavan-m`, or view his visual work on Behance at `https://www.behance.net/iniyavan_m`.
