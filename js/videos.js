@@ -241,6 +241,64 @@ function setupVideoLightbox() {
 
   let activeObjectUrl = null;
   let activeVideoId = null;
+  let enteredNativeFullscreen = false;
+
+  const isMobileViewport = () =>
+    window.matchMedia('(max-width: 768px), (hover: none) and (pointer: coarse)').matches;
+
+  const enterMobileLandscapeFullscreen = () => {
+    modal.classList.add('is-mobile-landscape');
+
+    const lockLandscape = () => {
+      if (screen.orientation && typeof screen.orientation.lock === 'function') {
+        screen.orientation.lock('landscape').catch(() => {});
+      }
+    };
+
+    const reqFs =
+      modal.requestFullscreen ||
+      modal.webkitRequestFullscreen ||
+      modal.msRequestFullscreen;
+
+    if (typeof reqFs === 'function') {
+      try {
+        const res = reqFs.call(modal);
+        if (res && typeof res.then === 'function') {
+          res.then(() => {
+            enteredNativeFullscreen = true;
+            lockLandscape();
+          }).catch(() => {
+            // Fallback: CSS .is-mobile-landscape rotates to full landscape automatically
+          });
+        } else {
+          enteredNativeFullscreen = true;
+          lockLandscape();
+        }
+      } catch (_) {}
+    }
+  };
+
+  const exitMobileLandscapeFullscreen = () => {
+    modal.classList.remove('is-mobile-landscape');
+    enteredNativeFullscreen = false;
+
+    if (screen.orientation && typeof screen.orientation.unlock === 'function') {
+      try {
+        screen.orientation.unlock();
+      } catch (_) {}
+    }
+
+    const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+    if (fsEl === modal) {
+      const exitFs = document.exitFullscreen || document.webkitExitFullscreen;
+      if (typeof exitFs === 'function') {
+        try {
+          const res = exitFs.call(document);
+          if (res && typeof res.catch === 'function') res.catch(() => {});
+        } catch (_) {}
+      }
+    }
+  };
 
   const releaseActiveBlob = () => {
     if (activeObjectUrl) {
@@ -251,12 +309,23 @@ function setupVideoLightbox() {
 
   const closeLightbox = () => {
     activeVideoId = null;
+    exitMobileLandscapeFullscreen();
     modal.classList.remove('is-open');
     modal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
     if (playerSlot) playerSlot.innerHTML = '';
     releaseActiveBlob();
   };
+
+  // If user exits native fullscreen on mobile (e.g. Android Back gesture), close lightbox cleanly
+  const handleFullscreenChange = () => {
+    const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+    if (!fsEl && enteredNativeFullscreen && modal.classList.contains('is-open')) {
+      closeLightbox();
+    }
+  };
+  document.addEventListener('fullscreenchange', handleFullscreenChange);
+  document.addEventListener('webkitfullscreenchange', handleFullscreenChange);
 
   const renderMeta = (item) => {
     if (!metaEl) return;
@@ -285,6 +354,11 @@ function setupVideoLightbox() {
     modal.classList.add('is-open');
     modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
+
+    // On mobile, enter fullscreen landscape synchronously inside the click gesture
+    if (isMobileViewport()) {
+      enterMobileLandscapeFullscreen();
+    }
 
     if (parsed.type === 'iframe') {
       playerSlot.innerHTML = `

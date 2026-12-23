@@ -1733,6 +1733,69 @@ h6 {
   }
 }
 
+/* ── MOBILE FULLSCREEN LANDSCAPE VIDEO MODE ─────── */
+.vlightbox.is-mobile-landscape {
+  padding: 0;
+  background: #000;
+}
+
+.vlightbox.is-mobile-landscape .vlightbox-dialog {
+  width: 100vw;
+  width: 100dvw;
+  height: 100vh;
+  height: 100dvh;
+  max-width: none;
+  border-radius: 0;
+  background: #000;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: none;
+}
+
+.vlightbox.is-mobile-landscape .vlightbox-stage {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  background: #000;
+}
+
+.vlightbox.is-mobile-landscape .vlightbox-stage video,
+.vlightbox.is-mobile-landscape .vlightbox-stage iframe {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.vlightbox.is-mobile-landscape .vlightbox-info {
+  display: none;
+}
+
+.vlightbox.is-mobile-landscape .vlightbox-close {
+  top: max(14px, env(safe-area-inset-top));
+  right: max(14px, env(safe-area-inset-right));
+  width: 42px;
+  height: 42px;
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+}
+
+/* Fallback for iOS Safari / browsers that don't lock orientation:
+   rotate full-screen into true 16:9 landscape while phone is held upright */
+@media (orientation: portrait) {
+  .vlightbox.is-mobile-landscape.is-open .vlightbox-dialog {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 100vh;
+    width: 100dvh;
+    height: 100vw;
+    height: 100dvw;
+    transform: translate(-50%, -50%) rotate(90deg);
+  }
+}
+
 @media (hover: none) {
   .filter-pill,
   .video-card {
