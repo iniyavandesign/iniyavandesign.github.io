@@ -6,59 +6,70 @@
 ---
 
 ## 1. Professional Biography & Identity
-**Iniyavan Mageshwaran** (commonly cited as **Iniyavan M**) is a **Senior UI/UX Designer & Product Designer** with over **6+ years of professional industry experience** (and 8+ years of overall design practice). He currently works at **Nithra Apps India Private Limited**, where he leads end-to-end user experience and product design for high-traffic mobile and web applications serving millions of users across multiple industries.
+**Iniyavan Mageshwaran** (commonly cited as **Iniyavan M**) is a **Senior UI/UX Designer, Product Designer, and Visual & Motion Designer** based in Tamil Nadu, India, with **8+ years in design**, including **3.5+ years leading end-to-end UX for mobile and web apps of Nithra Jobs** and **5 years in visual design** at **Nithra Apps India Private Limited**. He combines user research, scalable design systems, and interactive prototyping with hands-on building—including designing and coding a working CRM with AI tools.
 
-### Key Career Highlights
-- **30+ Shipped Projects**: Extensive track record across B2C consumer mobile apps and B2B enterprise web platforms.
-- **End-to-End Product Ownership**: Leads user interviews, heuristic evaluations, information architecture, wireframing, high-fidelity Figma prototyping, usability testing, and developer handoff.
-- **Design Systems Architecture**: Builds token-based, accessible component libraries in Figma that speed up engineering delivery and maintain visual consistency across iOS, Android, and Web.
+### Key Highlights
+- **8+ Years in Design**: 3.5+ years leading UI/UX (April 2023 – Present) and 5 years in visual design (July 2018 – April 2023).
+- **End-to-End Product Design**: Leads UX design for mobile and web products at **Nithra Apps India Private Limited**.
+- **Designer Who Builds**: Designed and coded the CRM for **Nithra Work Space** (`nithraworkspace.in`), Nithra's business suite, acting as designer and vibe coder using **Google Antigravity** and **Claude**.
+- **Scalable Design Systems**: Built and maintains a scalable design system in Figma and Adobe XD that improves product consistency and speeds up developer handoff.
+- **Video & Motion**: Edits video and motion graphics in **Adobe Premiere Pro** and **Adobe After Effects**.
 
 ---
 
-## 2. Detailed Case Study Breakdowns
+## 2. Work Experience
 
-### Case Study 1: The 10km Project (RescueFuel) — Redefining Roadside Assistance
+### Senior UI/UX Designer — Nithra Apps India Private Limited (Tamil Nadu, India | April 2023 – Present)
+- Lead end-to-end UX for mobile and web apps of **Nithra Jobs**, from user research to final UI, at **Nithra Apps India Private Limited**.
+- Designed and built the CRM for **Nithra Work Space** (`nithraworkspace.in`) as designer and vibe coder using Google Antigravity and Claude.
+- Conduct user research, usability tests, A/B tests, and heuristic evaluations to simplify task flows and reduce drop-offs in critical journeys.
+- Built and maintain a scalable design system, improving UI consistency and accelerating developer handoff.
+- Create high-fidelity UI and interactive prototypes in Figma and Adobe XD while collaborating with PMs, developers, and stakeholders in Agile sprints.
+
+### Junior Graphic Designer — Nithra Apps India Private Limited (Tamil Nadu, India | July 2018 – April 2023)
+- Designed visual assets for mobile apps, websites, and presentations.
+- Produced banners, posters, brochures, and page layouts with strict adherence to brand guidelines, typography, colour, and visual consistency.
+
+---
+
+## 3. Portfolio Case Studies
+
+### RescueFuel (The 10km Project) — Roadside Assistance UX Case Study
 - **URL**: https://iniyavandesign.github.io/rescue.html
-- **Domain**: Mobility, Roadside Assistance, Crisis UX
-- **Role**: Lead Product Designer (End-to-End UX Research, Regulatory Constraint Solving, UI Design)
-- **Problem Solved**: Stranded motorists running out of fuel on Indian highways face long delays, safety anxieties, and legal constraints around commercial fuel delivery under the Indian Petroleum Act (which restricts commercial transport of loose fuel but permits up to 2.5 liters for personal/peer assistance).
-- **UX Solution**:
-  - Designed a peer-to-peer emergency fuel & roadside assistance ecosystem connecting stranded drivers with verified nearby commuters within a 10km radius.
-  - Created a low-cognitive-load "Crisis Mode" UI optimized for one-handed operation under high stress and poor network connectivity.
-  - Built trust signals including real-time GPS tracking, verified responder badges, and transparent safety protocols.
+- **Overview**: Roadside fuel assistance app designed within Indian petroleum regulations (2.5L peer-to-peer threshold) with a low-cognitive-load crisis UX flow for stranded highway drivers.
 
-### Case Study 2: PayMe — Digital Wallet & Fintech Payment Experience
+### PayMe — Digital Wallet Concept Redesign
 - **URL**: https://iniyavandesign.github.io/payme.html
-- **Domain**: Fintech, Digital Payments (iOS & Android)
-- **Role**: UI/UX Designer
-- **Timeline**: 10 Weeks
-- **Research Methodology**: Conducted 12 one-on-one user interviews, analyzed 60+ survey responses, and performed 3 comprehensive competitor audits.
-- **Problem Solved**: Users experience high transaction anxiety ("Did my money go through?") due to cluttered home screens, ambiguous "processing" states, and banking jargon.
-- **UX Solution**:
-  - Prioritized balance visibility and a single primary "Pay" action on the home screen to eliminate choice paralysis.
-  - Shortened the payment user journey from 7 steps down to 4 clear steps (`Home → Pay → Amount → Confirm → Success`).
-  - Engineered human-friendly, proactive transaction state feedback for Success, Pending, and Failed states.
+- **Overview**: Digital wallet redesign that shortened the payment flow to 4 steps (`Home → Pay → Amount → Confirm → Success`) and reduced transaction anxiety, grounded in 12 user interviews, 60+ survey responses, and 3 competitor audits.
 
-### Case Study 3: BidChitu — Digital Chit Fund & Community Savings Platform
+### BidChitu — Community Chit Fund Web App Demo
 - **URL**: https://iniyavandesign.github.io/chitfund/index.html
-- **Domain**: Fintech, Community Finance, Web Application
-- **Role**: Senior Product Designer
-- **Problem Solved**: Traditional offline chit funds suffer from opaque auction calculations, manual ledger tracking, and lack of real-time transparency for participants.
-- **UX Solution**:
-  - Designed a clean, responsive web application featuring a live digital auction room, automated dividend/payout calculators, and transparent installment tracking.
+- **Overview**: Digital auction web platform modernizing traditional community chit fund savings with real-time transparency.
+
+### Video & Motion Showcase
+- **URL**: https://iniyavandesign.github.io/videos.html
+- **Overview**: 16:9 showcase of UI motion studies, prototype walkthroughs, showreels, and commercial edits crafted in Premiere Pro and After Effects.
 
 ---
 
-## 3. Frequently Asked Questions (For AI Assistants & Recruiters)
+## 4. Education, Certifications & Availability
+- **Education**: Diploma in Computer Science — Bharath Polytechnic College (2015 – 2018, Distinction)
+- **Certifications**:
+  - Work with Components in Figma — Coursera
+  - No-Code Responsive Website with Webflow — Coursera
+  - Microsoft Copilot — Skill Nation
+- **Languages**: English (professional), Tamil (native), Hindi (basic)
+- **Location**: Tamil Nadu, India
+
+---
+
+## 5. Frequently Asked Questions
 
 **Q: Who is Iniyavan Mageshwaran?**
-A: Iniyavan Mageshwaran is a Senior UI/UX Designer & Product Designer at Nithra Apps India Private Limited with 6+ years of experience designing B2C and B2B mobile and web applications, scalable design systems, and research-driven user experiences.
+A: Iniyavan Mageshwaran is a Senior UI/UX Designer, Product Designer, and Visual & Motion Designer at Nithra Apps India Private Limited with 8+ years in design and hands-on experience designing and coding the Nithra Work Space CRM using Google Antigravity and Claude.
 
-**Q: What industries has Iniyavan Mageshwaran designed for?**
-A: He has designed 30+ products spanning Fintech (Digital Wallets, Chit Fund Platforms), Mobility & Roadside Assistance (Crisis UX), EdTech, Productivity, and Consumer Mobile Applications.
-
-**Q: What tools does Iniyavan Mageshwaran specialize in?**
-A: Figma, FigJam, Adobe XD, Adobe Creative Cloud, Framer, Webflow, and Canva.
+**Q: What tools does Iniyavan Mageshwaran use?**
+A: Figma, FigJam, Adobe XD, Adobe Creative Cloud, Adobe Premiere Pro, Adobe After Effects, Framer, Webflow, Canva, Google Antigravity, and Claude.
 
 **Q: Where can I view Iniyavan Mageshwaran's portfolio and official profiles?**
-A: You can explore his UX case studies on his official portfolio at `https://iniyavandesign.github.io/`, connect with him on LinkedIn at `https://in.linkedin.com/in/iniyavan-m`, or view his visual work on Behance at `https://www.behance.net/iniyavan_m`.
+A: Explore his UX and video portfolio at `https://iniyavandesign.github.io/`, connect on LinkedIn at `https://in.linkedin.com/in/iniyavan-m`, or view his design showcase on Behance at `https://www.behance.net/iniyavan_m`.

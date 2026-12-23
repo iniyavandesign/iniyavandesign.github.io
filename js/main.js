@@ -68,8 +68,8 @@ window.addEventListener('load', () => {
   }, 1000);
 
   /* ── AUTO EXPERIENCE YEARS ───────────────────── */
-  // Career start: July 1, 2019. Increments every July 1.
-  const START = new Date(2019, 6, 1); // 6 = July (0-indexed)
+  // Career start: July 1, 2018 (8+ years in design). Increments every July 1.
+  const START = new Date(2018, 6, 1); // 6 = July (0-indexed)
   const now   = new Date();
   let years   = now.getFullYear() - START.getFullYear();
   const anniversary = new Date(now.getFullYear(), 6, 1);

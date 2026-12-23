@@ -2,91 +2,93 @@
 User-agent: *
 Allow: /
 Disallow: /*.pdf$
-Disallow: /iniyavan_m_ui_ux_designer.pdf
-Disallow: /image/iniyavan_m_ui_ux_designer.pdf
-Disallow: /image/iniyavan.pdf
+Disallow: /assets/cv/
 
 # Google Search & Google Gemini / AI Overviews (GEO)
 User-agent: Googlebot
 Allow: /
 Disallow: /*.pdf$
-Disallow: /iniyavan_m_ui_ux_designer.pdf
-Disallow: /image/iniyavan_m_ui_ux_designer.pdf
-Disallow: /image/iniyavan.pdf
+Disallow: /assets/cv/
 
 User-agent: Google-Extended
 Allow: /
 Disallow: /*.pdf$
-Disallow: /iniyavan_m_ui_ux_designer.pdf
-Disallow: /image/iniyavan_m_ui_ux_designer.pdf
-Disallow: /image/iniyavan.pdf
+Disallow: /assets/cv/
 
 User-agent: GoogleOther
 Allow: /
 Disallow: /*.pdf$
+Disallow: /assets/cv/
 
 # OpenAI / ChatGPT / SearchGPT Crawlers (GEO)
 User-agent: GPTBot
 Allow: /
 Disallow: /*.pdf$
-Disallow: /iniyavan_m_ui_ux_designer.pdf
-Disallow: /image/iniyavan_m_ui_ux_designer.pdf
-Disallow: /image/iniyavan.pdf
+Disallow: /assets/cv/
 
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /*.pdf$
-Disallow: /iniyavan_m_ui_ux_designer.pdf
-Disallow: /image/iniyavan_m_ui_ux_designer.pdf
-Disallow: /image/iniyavan.pdf
+Disallow: /assets/cv/
 
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /*.pdf$
+Disallow: /assets/cv/
 
 # Perplexity AI Crawlers
 User-agent: PerplexityBot
 Allow: /
 Disallow: /*.pdf$
+Disallow: /assets/cv/
 
 User-agent: Perplexity-User
 Allow: /
 Disallow: /*.pdf$
+Disallow: /assets/cv/
 
 # Anthropic / Claude Crawlers
 User-agent: ClaudeBot
 Allow: /
 Disallow: /*.pdf$
+Disallow: /assets/cv/
 
 User-agent: Claude-Web
 Allow: /
 Disallow: /*.pdf$
+Disallow: /assets/cv/
 
 User-agent: anthropic-ai
 Allow: /
 Disallow: /*.pdf$
+Disallow: /assets/cv/
 
 # Microsoft Copilot / Bing & Apple Intelligence Crawlers
 User-agent: Bingbot
 Allow: /
 Disallow: /*.pdf$
+Disallow: /assets/cv/
 
 User-agent: Applebot
 Allow: /
 Disallow: /*.pdf$
+Disallow: /assets/cv/
 
 User-agent: Applebot-Extended
 Allow: /
 Disallow: /*.pdf$
+Disallow: /assets/cv/
 
 # Meta AI & Cohere Crawlers
 User-agent: Meta-ExternalAgent
 Allow: /
 Disallow: /*.pdf$
+Disallow: /assets/cv/
 
 User-agent: cohere-ai
 Allow: /
 Disallow: /*.pdf$
+Disallow: /assets/cv/
 
 # Sitemaps & AI Context Files
 Sitemap: https://iniyavandesign.github.io/sitemap.xml

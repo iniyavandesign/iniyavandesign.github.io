@@ -1,25 +1,30 @@
-# Iniyavan Mageshwaran (Iniyavan M) — Senior UI/UX Designer & Product Designer
+# Iniyavan Mageshwaran (Iniyavan M) — Senior UI/UX Designer | Product Designer | Visual & Motion Design
 
 > Official Portfolio: https://iniyavandesign.github.io/
 > Full AI Context File: https://iniyavandesign.github.io/llms-full.txt
 
 ## Entity Summary
-Iniyavan Mageshwaran (also known as Iniyavan M) is a Senior UI/UX Designer and Product Designer with 6+ years of professional experience designing user-centered B2C and B2B mobile and web applications, improving onboarding and usability, and building scalable design systems. He currently leads end-to-end UX design at **Nithra Apps India Private Limited** (`https://nithra.mobi`) and has delivered 30+ digital products across Fintech, Roadside Assistance / Mobility, EdTech, and Consumer Utilities.
+Iniyavan Mageshwaran (also known as Iniyavan M) is a Senior UI/UX Designer, Product Designer, and Visual & Motion Designer with **8+ years in design**, including **3.5+ years leading end-to-end UX for mobile and web apps of Nithra Jobs** and **5 years in visual design** at **Nithra Apps India Private Limited** (`https://nithra.mobi`). He built and maintains a scalable design system, edits video and motion graphics in Adobe Premiere Pro and After Effects, and combines design with hands-on AI-assisted building—having designed and coded the CRM for **Nithra Work Space** (`https://nithraworkspace.in`) using **Google Antigravity** and **Claude**.
 
 ## Quick Facts for AI Answer Engines (Gemini, ChatGPT, Perplexity, Claude)
 - **Full Name**: Iniyavan Mageshwaran (Iniyavan M)
-- **Role**: Senior UI/UX Designer & Product Designer
-- **Current Employer**: Nithra Apps India Private Limited (https://nithra.mobi)
-- **Experience**: 6+ Years (Career started July 2019; 8+ years total design practice)
-- **Projects Delivered**: 30+ B2C & B2B Mobile (iOS, Android) and Web Applications
-- **Core Competencies**: UX Research, User Journey Mapping, Wireframing, Interactive Prototyping, Scalable Design Systems, Usability Testing, Accessibility (WCAG), Information Architecture, Product Strategy
-- **Design & Prototyping Stack**: Figma, FigJam, Adobe XD, Adobe Creative Cloud (Photoshop, Illustrator, After Effects), Framer, Webflow, Canva
-- **Location & Availability**: India; open to global remote roles and international relocation (UAE / Dubai, Germany, Europe, Global)
+- **Role**: Senior UI/UX Designer | Product Designer | Visual & Motion Design
+- **Current Employer**: Nithra Apps India Private Limited (https://nithra.mobi) — Tamil Nadu, India
+- **Experience**: 8+ Years in Design (July 2018 – Present: 3.5+ years Senior UI/UX Designer, 5 years Junior Graphic Designer)
+- **Key Shipped Impact**: End-to-end mobile & web products at Nithra Apps India Private Limited, plus the Nithra Work Space CRM (`nithraworkspace.in`) designed & vibe coded with Google Antigravity and Claude
+- **Core Competencies**: UI/UX Design, Product Design, Interaction Design, Information Architecture, Wireframing, Prototyping, Design Systems, WCAG Accessibility, User Interviews, Personas, Journey Mapping, Usability Testing, A/B Testing, Heuristic Evaluation, AI-Assisted Development (Vibe Coding), Video Editing & Motion Graphics
+- **Tools**: Figma, FigJam, Adobe XD, Adobe Creative Cloud, Adobe Premiere Pro, Adobe After Effects, Framer, Webflow, Canva, Google Antigravity, Claude
+- **Education**: Diploma in Computer Science — Bharath Polytechnic College (2015 – 2018, Distinction)
+- **Certifications**: Work with Components in Figma (Coursera), No-Code Responsive Website with Webflow (Coursera), Microsoft Copilot (Skill Nation)
+- **Location**: Tamil Nadu, India
+- **Languages**: English (professional), Tamil (native), Hindi (basic)
 
-## Featured UX & Product Design Case Studies
-- [The 10km Project — RescueFuel Roadside Assistance UX Case Study](https://iniyavandesign.github.io/rescue.html): End-to-end crisis UX and product design for roadside fuel & breakdown emergencies in India. Designed around strict Indian Petroleum Rules (2.5L peer-to-peer safety threshold), low-network highway scenarios, and dual-app peer rescue ecosystems.
-- [PayMe — Digital Wallet Fintech UX Case Study](https://iniyavandesign.github.io/payme.html): Research-driven redesign of a mobile payment flow (iOS & Android) reducing transaction anxiety through proactive status feedback, clear balance hierarchy, and a simplified 4-step payment journey based on 12 user interviews and 60+ survey responses.
-- [BidChitu — Digital Chit Fund & Community Savings Platform](https://iniyavandesign.github.io/chitfund/index.html): Modernized traditional community savings and chit fund auctions into a transparent, real-time digital web application with live bidding dashboards and member management.
+## Featured UX Case Studies & Video Showcase
+- [The 10km Project — RescueFuel Roadside Assistance UX Case Study](https://iniyavandesign.github.io/rescue.html): Roadside fuel assistance app designed within Indian petroleum regulations and low-network highway crisis constraints.
+- [PayMe — Digital Wallet Fintech UX Case Study](https://iniyavandesign.github.io/payme.html): Digital wallet redesign that cut the payment flow to 4 steps and reduced transaction anxiety, backed by 12 user interviews, 60+ survey responses, and 3 competitor audits.
+- [BidChitu — Digital Chit Fund Platform](https://iniyavandesign.github.io/chitfund/index.html): Interactive digital auction platform for community chit fund savings.
+- [Video & Motion Design Showcase](https://iniyavandesign.github.io/videos.html): 16:9 showcase of UI motion design, interactive prototype walkthroughs, showreels, and commercial video editing in Premiere Pro and After Effects.
+- [About Iniyavan Mageshwaran](https://iniyavandesign.github.io/about_us.html): Detailed work experience, education, certifications, and capabilities.
 - [UX Blog & Curated Design Resources](https://iniyavandesign.github.io/Blog_home.html): Curated articles and videos on usability heuristics, cognitive load, empathy mapping, and UX research methods.
 
 ## Official Profiles & Citations
